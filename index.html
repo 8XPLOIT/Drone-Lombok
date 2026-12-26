@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Jasa Foto & Video Drone Lombok | Kapten Nemo & Kartayadi</title>
+  <meta name="description" content="Layanan dokumentasi foto dan video udara di Lombok dengan tim dua orang (Pilot & DoP/VO) menggunakan DJI Lito X1. Paket mulai Rp 150.000, radius terbang maks. 3 km dari titik take-off.">
+  <meta property="og:title" content="Jasa Foto & Video Drone Lombok">
+  <meta property="og:description" content="Tim 2 orang (Kapten Nemo & Kartayadi) dengan DJI Lito X1 4K HDR 48MP. Paket Express Rp 150.000, Reguler Rp 250.000, Properti Rp 400.000.">
+  <meta property="og:type" content="website">
+  <!-- Ganti og:image dengan URL penuh setelah publish di GitHub Pages agar pratinjau WhatsApp tampil -->
+  <meta property="og:image" content="./assets/img/hero-coastline.jpg">
+  <meta name="theme-color" content="#0A1522" id="meta-theme-color">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230A1522'/%3E%3Ccircle cx='16' cy='16' r='5' fill='none' stroke='%23D4B06A' stroke-width='2.2'/%3E%3Cpath d='M7 7l4.2 4.2M25 7l-4.2 4.2M7 25l4.2-4.2M25 25l-4.2-4.2' stroke='%23D4B06A' stroke-width='2' stroke-linecap='round'/%3E%3Ccircle cx='7' cy='7' r='2.2' fill='%23F5F2EB'/%3E%3Ccircle cx='25' cy='7' r='2.2' fill='%23F5F2EB'/%3E%3Ccircle cx='7' cy='25' r='2.2' fill='%23F5F2EB'/%3E%3Ccircle cx='25' cy='25' r='2.2' fill='%23F5F2EB'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  </noscript>
+
+  <!-- Set tema sebelum first paint agar tidak terjadi kedipan warna saat muat ulang -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('drone_lombok_theme');
+        var theme = (saved === 'light' || saved === 'dark') ? saved : 'dark';
+        document.documentElement.setAttribute('data-theme', theme);
+        var meta = document.getElementById('meta-theme-color');
+        if (meta) meta.setAttribute('content', theme === 'light' ? '#F3EFE6' : '#0A1522');
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <script src="./assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#konten-utama">Lewati ke konten utama</a>
+
+  <!-- Lapisan refraksi cahaya pantai halus agar efek kaca Apple memiliki kedalaman optik nyata -->
+  <div class="ambient-field" aria-hidden="true">
+    <span class="ambient-orb orb-ocean"></span>
+    <span class="ambient-orb orb-brass"></span>
+    <span class="ambient-orb orb-horizon"></span>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <div class="nav-shell liquid-surface">
+        <a class="brand" href="#top" aria-label="Beranda Jasa Foto dan Video Drone">
+          <svg class="brand-mark" width="24" height="24" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <circle cx="16" cy="16" r="5" stroke="currentColor" stroke-width="2.2"/>
+            <path d="M7.5 7.5L12 12M24.5 7.5L20 12M7.5 24.5L12 20M24.5 24.5L20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="7" cy="7" r="2.2" fill="currentColor"/>
+            <circle cx="25" cy="7" r="2.2" fill="currentColor"/>
+            <circle cx="7" cy="25" r="2.2" fill="currentColor"/>
+            <circle cx="25" cy="25" r="2.2" fill="currentColor"/>
+          </svg>
+          <span class="brand-text">
+            <strong>Drone Lombok</strong>
+            <span class="brand-sub">DJI Lito X1</span>
+          </span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Navigasi utama">
+          <a href="#tarif">Tarif</a>
+          <a href="#tim-perangkat">Tim &amp; Gear</a>
+          <a href="#ketentuan">Ketentuan</a>
+          <a href="#banner">Banner</a>
+          <a href="#pesan">Pesan</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="theme-toggle liquid-btn"
+            id="theme-toggle"
+            aria-label="Aktifkan mode terang"
+            aria-pressed="false"
+            title="Ganti mode tampilan"
+          >
+            <span class="btn-content theme-icons" aria-hidden="true">
+              <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                <circle cx="12" cy="12" r="4"/>
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+              </svg>
+              <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+              </svg>
+              <span class="theme-label" id="theme-label">Terang</span>
+            </span>
+          </button>
+
+          <a href="#pesan" class="btn-glass-primary liquid-btn nav-cta">
+            <span class="btn-content">Pesan</span>
+          </a>
+
+          <button
+            type="button"
+            class="menu-toggle liquid-btn"
+            id="menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Buka menu navigasi"
+          >
+            <span class="btn-content menu-toggle-inner">
+              <svg class="icon-menu" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <path d="M4 7h16M4 12h16M4 17h16"/>
+              </svg>
+              <svg class="icon-close" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                <path d="M6 6l12 12M18 6L6 18"/>
+              </svg>
+              <span>Menu</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-menu liquid-surface" id="mobile-menu" hidden>
+        <nav class="mobile-nav" aria-label="Navigasi seluler">
+          <a href="#tarif">Tarif Paket</a>
+          <a href="#tim-perangkat">Tim &amp; Perangkat</a>
+          <a href="#ketentuan">Ketentuan Layanan</a>
+          <a href="#banner">Materi Banner 9:16</a>
+          <a href="#pesan" class="mobile-nav-accent">Form Pemesanan &amp; WhatsApp</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="konten-utama">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Lombok Tengah dan sekitarnya</p>
+          <h1>Jasa foto dan video drone.</h1>
+          <p class="hero-lead">
+            Dokumentasi udara dengan tim dua orang: Kartayadi sebagai Pilot dan Kapten Nemo sebagai DoP/VO. Menggunakan DJI Lito X1 beresolusi 4K HDR 48MP dengan radius terbang maksimal 3 km dari titik take-off.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#tarif" class="btn-glass-primary liquid-btn btn-lg">
+              <span class="btn-content">
+                <span>Pilih paket</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7"/>
+                </svg>
+              </span>
+            </a>
+            <a href="#pesan" class="btn-glass liquid-btn btn-lg">
+              <span class="btn-content">Hubungi WhatsApp</span>
+            </a>
+          </div>
+
+          <dl class="hero-facts">
+            <div class="fact-item">
+              <dt>Harga mulai</dt>
+              <dd class="mono-num">Rp 150.000</dd>
+            </div>
+            <div class="fact-item">
+              <dt>Radius terbang</dt>
+              <dd class="mono-num">Maks. 3 km</dd>
+            </div>
+            <div class="fact-item">
+              <dt>Pembayaran</dt>
+              <dd>BCA, QRIS, DANA</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-media">
+          <div class="media-frame liquid-frame">
+            <img
+              src="./assets/img/hero-coastline.jpg"
+              alt="Foto udara garis pantai dan jalan berliku di pesisir Lombok dari ketinggian"
+              width="1030"
+              height="770"
+              fetchpriority="high"
+            >
+          </div>
+          <figcaption class="media-caption">
+            <span>Ilustrasi sudut pandang udara pesisir Lombok</span>
+            <span class="mono-num">4K HDR / 48 MP</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="tarif" aria-labelledby="heading-tarif">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow">Daftar tarif</p>
+            <h2 id="heading-tarif">Pilih paket sesuai kebutuhan lokasi.</h2>
+          </div>
+          <p class="section-note">
+            Semua paket sudah termasuk foto dan video, file mentah, file pilihan, serta klip highlight tanpa edit. Biaya transportasi tim dikonfirmasi terpisah sesuai jarak lokasi.
+          </p>
+        </div>
+
+        <div class="rate-tabs-wrap" data-reveal>
+          <div class="segmented-glass liquid-surface" role="tablist" aria-label="Pilihan paket jasa drone" id="package-tablist">
+            <span class="seg-thumb liquid-thumb" id="package-thumb" aria-hidden="true"></span>
+            <button type="button" class="seg-tab" role="tab" id="tab-express" aria-selected="false" aria-controls="panel-paket" data-pkg="express" tabindex="-1">
+              <span class="seg-label">Express</span>
+              <span class="seg-price mono-num">Rp 150.000</span>
+            </button>
+            <button type="button" class="seg-tab is-active" role="tab" id="tab-reguler" aria-selected="true" aria-controls="panel-paket" data-pkg="reguler" tabindex="0">
+              <span class="seg-label">Reguler</span>
+              <span class="seg-price mono-num">Rp 250.000</span>
+            </button>
+            <button type="button" class="seg-tab" role="tab" id="tab-properti" aria-selected="false" aria-controls="panel-paket" data-pkg="properti" tabindex="-1">
+              <span class="seg-label">Properti</span>
+              <span class="seg-price mono-num">Rp 400.000</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="rate-panel surface-card" role="tabpanel" id="panel-paket" aria-labelledby="tab-reguler" data-reveal>
+          <div class="rate-panel-grid" id="rate-panel-content">
+            <div class="rate-details">
+              <div class="rate-header-row">
+                <h3 id="pkg-title">Paket Reguler</h3>
+                <p class="rate-price mono-num" id="pkg-base-price">Rp 250.000</p>
+              </div>
+              <p class="rate-summary" id="pkg-summary">
+                Cocok untuk promosi UMKM, kafe, villa atau homestay, serta lokasi wisata dan destinasi lokal.
+              </p>
+
+              <div class="rate-group">
+                <h4>Kebutuhan yang dicakup</h4>
+                <ul class="clean-list" id="pkg-uses">
+                  <li>Promosi UMKM dan tempat usaha</li>
+                  <li>Kafe, restoran, villa, atau homestay</li>
+                  <li>Lokasi wisata dan destinasi terbuka</li>
+                </ul>
+              </div>
+
+              <div class="rate-group">
+                <h4>Yang Anda terima</h4>
+                <ul class="clean-list" id="pkg-includes">
+                  <li>Pengambilan foto dan video udara</li>
+                  <li>Seluruh file mentah hasil rekaman</li>
+                  <li>File pilihan dan klip highlight (tanpa edit)</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="rate-config">
+              <label class="addon-toggle liquid-surface" for="addon-edit">
+                <input type="checkbox" id="addon-edit">
+                <span class="addon-check" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 13l4 4L19 7"/>
+                  </svg>
+                </span>
+                <span class="addon-copy">
+                  <span class="addon-title">Tambahan edit video Reels/TikTok</span>
+                  <span class="addon-desc">30 sampai 60 detik, musik dan penyesuaian warna standar.</span>
+                </span>
+                <span class="addon-price mono-num">+Rp 75.000</span>
+              </label>
+
+              <div class="estimate-row">
+                <div>
+                  <span class="estimate-label" id="estimate-label">Estimasi tarif paket</span>
+                  <span class="estimate-note">Belum termasuk transport tim jika diperlukan</span>
+                </div>
+                <strong class="estimate-total mono-num" id="pkg-total-price">Rp 250.000</strong>
+              </div>
+
+              <div class="wa-picker">
+                <span class="picker-label" id="quick-wa-label">Pilih kontak WhatsApp tujuan</span>
+                <div class="segmented-glass segmented-compact liquid-surface" role="radiogroup" aria-labelledby="quick-wa-label" id="quick-wa-group">
+                  <span class="seg-thumb liquid-thumb" id="quick-wa-thumb" aria-hidden="true"></span>
+                  <button type="button" class="seg-tab is-active" role="radio" aria-checked="true" data-contact="nemo">
+                    <span class="seg-label">Kapten Nemo</span>
+                    <span class="seg-price">DoP/VO · 082339800565</span>
+                  </button>
+                  <button type="button" class="seg-tab" role="radio" aria-checked="false" data-contact="kartayadi">
+                    <span class="seg-label">Kartayadi</span>
+                    <span class="seg-price">Pilot · 085253658140</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="config-actions">
+                <a
+                  id="quick-wa-link"
+                  class="btn-glass-primary liquid-btn btn-lg btn-block"
+                  href="https://wa.me/6282339800565"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="btn-content">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                    </svg>
+                    <span id="quick-wa-btn-text">Pesan ke Kapten Nemo</span>
+                  </span>
+                </a>
+                <a href="#pesan" class="btn-glass liquid-btn btn-block">
+                  <span class="btn-content">Isi detail lokasi &amp; tanggal dulu</span>
+                </a>
+              </div>
+
+              <p class="payment-strip">
+                <span>Metode pembayaran:</span>
+                <span class="pay-chip">BCA</span>
+                <span class="pay-chip">QRIS</span>
+                <span class="pay-chip">DANA</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panorama-band" aria-label="Ilustrasi bentang alam pesisir Lombok" data-reveal>
+      <div class="container">
+        <div class="panorama-frame">
+          <img
+            src="./assets/img/panorama-lombok.jpg"
+            alt="Panorama perbukitan dan teluk pantai di Lombok dilihat dari udara"
+            width="1033"
+            height="268"
+            loading="lazy"
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tim-perangkat" aria-labelledby="heading-tim">
+      <div class="container">
+        <div class="crew-gear-grid">
+          <div class="crew-col" data-reveal>
+            <p class="eyebrow">Tim lapangan</p>
+            <h2 id="heading-tim">Dua orang setiap sesi terbang.</h2>
+            <p class="section-note">
+              Satu fokus mengendalikan drone, satu fokus mengarahkan sudut pengambilan gambar dan memantau area sekitar. Anda bebas menghubungi salah satu kontak di bawah untuk cek jadwal.
+            </p>
+
+            <div class="crew-list">
+              <article class="crew-row surface-row">
+                <div class="monogram" aria-hidden="true">KN</div>
+                <div class="crew-info">
+                  <h3>Kapten Nemo</h3>
+                  <p class="crew-role">Director of Photography &amp; Visual Observer</p>
+                  <p class="crew-desc">Pengarahan framing, pemantauan visual lapangan, dan koordinasi materi.</p>
+                </div>
+                <a
+                  class="btn-glass liquid-btn crew-wa"
+                  href="https://wa.me/6282339800565?text=Halo%20Kapten%20Nemo%2C%20saya%20ingin%20tanya%20jadwal%20jasa%20drone."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="btn-content mono-num">082339800565</span>
+                </a>
+              </article>
+
+              <article class="crew-row surface-row">
+                <div class="monogram" aria-hidden="true">KY</div>
+                <div class="crew-info">
+                  <h3>Kartayadi</h3>
+                  <p class="crew-role">Drone Pilot</p>
+                  <p class="crew-desc">Pengoperasian penerbangan, keselamatan udara, dan pengecekan zona aman.</p>
+                </div>
+                <a
+                  class="btn-glass liquid-btn crew-wa"
+                  href="https://wa.me/6285253658140?text=Halo%20Kartayadi%2C%20saya%20ingin%20tanya%20jadwal%20jasa%20drone."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span class="btn-content mono-num">085253658140</span>
+                </a>
+              </article>
+            </div>
+          </div>
+
+          <div class="gear-col surface-card" data-reveal>
+            <div class="gear-photo">
+              <img
+                src="./assets/img/detail-bay.jpg"
+                alt="Tampilan tebing dan teluk biru di Lombok dari sudut kamera udara"
+                width="958"
+                height="808"
+                loading="lazy"
+              >
+            </div>
+            <div class="gear-body">
+              <p class="eyebrow">Perangkat utama</p>
+              <h3>DJI Lito X1</h3>
+              <dl class="spec-grid">
+                <div>
+                  <dt>Sensor kamera</dt>
+                  <dd>1/1.3 inci CMOS 48 MP, f/1.7</dd>
+                </div>
+                <div>
+                  <dt>Resolusi video</dt>
+                  <dd>4K/60fps HDR, 4K/100fps, vertikal 2.7K</dd>
+                </div>
+                <div>
+                  <dt>Profil warna</dt>
+                  <dd>10-bit D-Log M</dd>
+                </div>
+                <div>
+                  <dt>Sensor rintangan</dt>
+                  <dd>Omnidirectional dan LiDAR depan</dd>
+                </div>
+                <div>
+                  <dt>Waktu terbang</dt>
+                  <dd>23 menit tipikal, maks. 36 menit</dd>
+                </div>
+                <div>
+                  <dt>Ketahanan angin</dt>
+                  <dd>Maks. 10,7 m/s (bobot &lt; 249 g)</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="ketentuan" aria-labelledby="heading-ketentuan">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow">Informasi &amp; ketentuan</p>
+            <h2 id="heading-ketentuan">Aturan kerja yang jelas sebelum terbang.</h2>
+          </div>
+          <p class="section-note">
+            Semua poin ini juga tercantum pada banner informasi agar Anda dan tim punya acuan yang sama sejak awal.
+          </p>
+        </div>
+
+        <ol class="terms-list" data-reveal>
+          <li class="term-row">
+            <span class="term-num mono-num">01</span>
+            <h3>File &amp; edit video</h3>
+            <p>Setiap paket mencakup foto dan video, file mentah, file pilihan, serta klip highlight tanpa edit. Tambahan edit video Reels/TikTok berdurasi 30 sampai 60 detik (musik dan penyesuaian warna standar) mulai Rp 75.000.</p>
+          </li>
+          <li class="term-row">
+            <span class="term-num mono-num">02</span>
+            <h3>Radius terbang 3 km</h3>
+            <p>Batas radius maksimal 3 km adalah jarak terbang drone dari titik take-off di lokasi klien, bukan jarak tempuh perjalanan tim menuju lokasi.</p>
+          </li>
+          <li class="term-row">
+            <span class="term-num mono-num">03</span>
+            <h3>Transportasi tim terpisah</h3>
+            <p>Biaya transportasi tim menuju titik pemotretan atau perekaman dikonfirmasi terpisah melalui WhatsApp sesuai jarak lokasi.</p>
+          </li>
+          <li class="term-row">
+            <span class="term-num mono-num">04</span>
+            <h3>Cuaca, sinyal, dan zona aman</h3>
+            <p>Jadwal terbang menyesuaikan cuaca, kekuatan sinyal, serta aturan zona aman (termasuk area sekitar bandara dan kawasan terbatas). Reschedule gratis bila hujan atau angin kencang.</p>
+          </li>
+          <li class="term-row">
+            <span class="term-num mono-num">05</span>
+            <h3>DP &amp; pengiriman file</h3>
+            <p>Booking jadwal dengan DP 30% sampai 50%. Pelunasan dilakukan di lokasi sebelum seluruh file dipindahkan via Google Drive atau langsung ke ponsel Anda.</p>
+          </li>
+          <li class="term-row">
+            <span class="term-num mono-num">06</span>
+            <h3>Metode pembayaran</h3>
+            <p>Pembayaran tersedia melalui transfer BCA, QRIS, atau DANA. Detail pembayaran diberikan langsung saat konfirmasi jadwal via WhatsApp.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="banner" aria-labelledby="heading-banner">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow">Materi promosi</p>
+            <h2 id="heading-banner">Banner informasi ukuran 9:16.</h2>
+          </div>
+          <p class="section-note">
+            Ketuk salah satu poster untuk memperbesar tampilan atau mengunduhnya langsung guna dibagikan lewat WhatsApp Status dan Instagram Story.
+          </p>
+        </div>
+
+        <div class="banner-grid" data-reveal>
+          <article class="banner-card">
+            <button
+              type="button"
+              class="banner-trigger"
+              data-lightbox-src="./assets/img/banner-tarif-9x16.jpg"
+              data-lightbox-alt="Banner vertikal 9:16 daftar tarif paket jasa foto dan video drone"
+              data-lightbox-title="Banner 1: Daftar Tarif Paket"
+              data-lightbox-download="banner-tarif-drone-9x16.jpg"
+            >
+              <img
+                src="./assets/img/banner-tarif-9x16.jpg"
+                alt="Banner vertikal daftar tarif paket Express, Reguler, dan Properti"
+                width="756"
+                height="1344"
+                loading="lazy"
+              >
+            </button>
+            <div class="banner-meta">
+              <div>
+                <h3>Daftar tarif paket</h3>
+                <p>Format 9:16 (756 x 1344 px)</p>
+              </div>
+              <a class="btn-glass liquid-btn" href="./assets/img/banner-tarif-9x16.jpg" download="banner-tarif-drone-9x16.jpg">
+                <span class="btn-content">Unduh</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="banner-card">
+            <button
+              type="button"
+              class="banner-trigger"
+              data-lightbox-src="./assets/img/banner-ketentuan-9x16.jpg"
+              data-lightbox-alt="Banner vertikal 9:16 informasi dan ketentuan jasa foto dan video drone"
+              data-lightbox-title="Banner 2: Informasi & Ketentuan"
+              data-lightbox-download="banner-ketentuan-drone-9x16.jpg"
+            >
+              <img
+                src="./assets/img/banner-ketentuan-9x16.jpg"
+                alt="Banner vertikal informasi file, radius terbang, booking, dan metode pembayaran"
+                width="756"
+                height="1344"
+                loading="lazy"
+              >
+            </button>
+            <div class="banner-meta">
+              <div>
+                <h3>Informasi &amp; ketentuan</h3>
+                <p>Format 9:16 (756 x 1344 px)</p>
+              </div>
+              <a class="btn-glass liquid-btn" href="./assets/img/banner-ketentuan-9x16.jpg" download="banner-ketentuan-drone-9x16.jpg">
+                <span class="btn-content">Unduh</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pesan" aria-labelledby="heading-pesan">
+      <div class="container">
+        <div class="booking-grid surface-card" data-reveal>
+          <div class="booking-intro">
+            <p class="eyebrow">Pemesanan &amp; konsultasi</p>
+            <h2 id="heading-pesan">Kirim pesan langsung ke WhatsApp pilihan Anda.</h2>
+            <p class="section-note">
+              Lengkapi data singkat di samping agar pesan yang terkirim sudah rapi dan jelas. Anda bisa memilih mengirim langsung ke <strong>Kapten Nemo (DoP/VO)</strong> atau <strong>Kartayadi (Pilot)</strong>.
+            </p>
+
+            <div class="wa-preview-box">
+              <div class="wa-preview-head">
+                <span>Pratinjau pesan</span>
+                <button type="button" class="copy-chip liquid-btn" id="copy-message-btn">
+                  <span class="btn-content">Salin teks</span>
+                </button>
+              </div>
+              <pre id="message-preview" class="message-preview"></pre>
+              <p class="live-status" id="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <form class="booking-form" id="booking-form" novalidate>
+            <div class="field-group">
+              <label for="input-nama">Nama Anda</label>
+              <input type="text" id="input-nama" name="nama" autocomplete="name" placeholder="Contoh: Raka Pratama">
+              <p class="field-error" id="err-nama" hidden></p>
+            </div>
+
+            <div class="field-group">
+              <label for="input-lokasi">Lokasi / desa / kecamatan</label>
+              <input type="text" id="input-lokasi" name="lokasi" placeholder="Contoh: Kuta Mandalika, Pujut">
+              <p class="field-error" id="err-lokasi" hidden></p>
+            </div>
+
+            <div class="field-row">
+              <div class="field-group">
+                <label for="input-tanggal">Rencana tanggal (opsional)</label>
+                <input type="date" id="input-tanggal" name="tanggal">
+              </div>
+
+              <div class="field-group">
+                <label for="input-paket">Paket</label>
+                <select id="input-paket" name="paket">
+                  <option value="express">Express (Rp 150.000)</option>
+                  <option value="reguler" selected>Reguler (Rp 250.000)</option>
+                  <option value="properti">Properti (Rp 400.000)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="input-catatan">Kebutuhan / objek (opsional)</label>
+              <textarea id="input-catatan" name="catatan" rows="3" placeholder="Contoh: Foto dan video area vila saat pagi hari untuk promosi Instagram."></textarea>
+            </div>
+
+            <label class="addon-toggle addon-compact liquid-surface" for="form-addon-edit">
+              <input type="checkbox" id="form-addon-edit">
+              <span class="addon-check" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 13l4 4L19 7"/>
+                </svg>
+              </span>
+              <span class="addon-copy">
+                <span class="addon-title">Sertakan edit video Reels/TikTok</span>
+                <span class="addon-desc">Mulai Rp 75.000 (30-60 detik, musik &amp; warna)</span>
+              </span>
+            </label>
+
+            <fieldset class="contact-fieldset">
+              <legend>Kirim ke siapa?</legend>
+              <div class="contact-options">
+                <label class="contact-choice liquid-surface">
+                  <input type="radio" name="recipient" value="nemo" checked>
+                  <span class="choice-body">
+                    <strong>Kapten Nemo</strong>
+                    <span class="choice-meta">DoP / VO · 082339800565</span>
+                  </span>
+                </label>
+
+                <label class="contact-choice liquid-surface">
+                  <input type="radio" name="recipient" value="kartayadi">
+                  <span class="choice-body">
+                    <strong>Kartayadi</strong>
+                    <span class="choice-meta">Pilot · 085253658140</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-glass-primary liquid-btn btn-lg btn-block" id="submit-wa-btn">
+                <span class="btn-content">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                  </svg>
+                  <span id="submit-wa-text">Kirim ke Kapten Nemo</span>
+                </span>
+              </button>
+              <button type="button" class="btn-glass liquid-btn btn-block" id="alt-wa-btn">
+                <span class="btn-content" id="alt-wa-text">Atau kirim ke Kartayadi (085253658140)</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Jasa Foto &amp; Video Drone</strong>
+        <p>Tim dua orang menggunakan DJI Lito X1. Radius terbang maks. 3 km dari titik take-off. Biaya transportasi tim dikonfirmasi terpisah.</p>
+      </div>
+
+      <div class="footer-contacts">
+        <a href="https://wa.me/6282339800565" target="_blank" rel="noopener noreferrer">
+          <span>Kapten Nemo (DoP/VO)</span>
+          <strong class="mono-num">082339800565</strong>
+        </a>
+        <a href="https://wa.me/6285253658140" target="_blank" rel="noopener noreferrer">
+          <span>Kartayadi (Pilot)</span>
+          <strong class="mono-num">085253658140</strong>
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Pembayaran: BCA, QRIS, DANA</span>
+        <span>Lombok Tengah, NTB</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog liquid-surface">
+      <div class="lightbox-head">
+        <h3 id="lightbox-title">Pratinjau Banner</h3>
+        <div class="lightbox-actions">
+          <a id="lightbox-download" class="btn-glass liquid-btn" href="./assets/img/banner-tarif-9x16.jpg" download="banner-tarif-drone-9x16.jpg">
+            <span class="btn-content">Unduh</span>
+          </a>
+          <button type="button" class="btn-glass liquid-btn" id="lightbox-close" aria-label="Tutup pratinjau">
+            <span class="btn-content">Tutup</span>
+          </button>
+        </div>
+      </div>
+      <div class="lightbox-stage">
+        <img id="lightbox-img" src="./assets/img/banner-tarif-9x16.jpg" alt="" width="756" height="1344">
+      </div>
+    </div>
+  </div>
+</body>
+</html>
