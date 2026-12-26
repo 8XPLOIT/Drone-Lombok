@@ -112,7 +112,7 @@
     var en = document.documentElement.lang === 'en', pkg = PACKAGES[o.pkg] || PACKAGES.reguler;
     function t(a, b) { return en ? b : a; }
     function clean(v) { return String(v || '').replace(/[*_~`]/g, '').replace(/\s*\n\s*/g, ' '); }
-    var L = [t('*PESANAN JASA DRONE*', '*DRONE BOOKING*'), ''];
+    var L = [t('*PESANAN JASA DRONE LOMBOK*', '*DRONE LOMBOK BOOKING*'), ''];
     function row(a, b, v) { L.push('*' + t(a, b) + ':* ' + v); }
     if (o.nama) row('Nama', 'Name', clean(o.nama));
     if (o.lokasi) row('Lokasi', 'Location', clean(o.lokasi));
@@ -121,7 +121,7 @@
     row('Edit Reels/Story', 'Reels/Story edit', o.editAddon ? t('Ya, mulai Rp 75.000', 'Yes, from Rp 75.000') : t('Tidak', 'No'));
     row('Estimasi', 'Estimate', (o.editAddon ? t('mulai ', 'from ') : '') + formatRupiah(pkg.price + (o.editAddon ? ADDON_EDIT_PRICE : 0)));
     if (o.catatan) row('Catatan', 'Notes', clean(o.catatan));
-    L.push('', t('_Belum termasuk transport. Mohon konfirmasi jadwalnya._', '_Transport not included. Please confirm availability._'));
+    L.push('', t('_Belum termasuk transport. Mohon konfirmasi jadwalnya. Silahkan diskusikan..._', '_Transport not included. Please confirm availability. Lets talk about it..._'));
     return L.join('\n');
   }
 
