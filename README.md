@@ -1,42 +1,21 @@
-# Jasa Foto & Video Drone (GitHub Pages)
+# Drone Lombok: jasa foto dan video udara
 
-Website statis satu halaman (HTML5, CSS3, Vanilla JS) tanpa backend dan tanpa build step. Siap langsung diunggah ke GitHub Pages.
+Website satu halaman untuk layanan drone di Lombok (DJI Lito X1). HTML, CSS, dan JavaScript murni, tanpa build.
 
-## Fitur Utama
+## Fitur
+- Tampilan glassmorphism, hero berlatar drone, mode gelap/terang
+- Bahasa Indonesia dan Inggris
+- Form pesanan dengan pratinjau dan format WhatsApp (*tebal*, _miring_), terkirim ke admin 082339800565
+- Penjelasan peran Pilot, DoP, dan VO
+- Tiga banner 9:16 siap unduh
+- Meta SEO, data terstruktur, robots.txt; tahun footer otomatis
 
-- Konsep visual Opsi 3 (Navy & Brass) dengan tombol bergaya **Apple Liquid Glass** (blur, pinggiran pembias cahaya, dan kilau spekular interaktif).
-- **Mode Dark / Light** dengan tombol toggle di header, tersimpan otomatis di browser (`localStorage`). Semua pasangan teks dan latar sudah diverifikasi memenuhi standar kontras WCAG AA.
-- **Tab paket interaktif** (Express Rp 150.000, Reguler Rp 250.000, Properti Rp 400.000) dengan indikator kaca bergeser halus serta kalkulator tambahan edit Reels/TikTok (+Rp 75.000).
-- **Pilihan dua kontak WhatsApp**: klien dapat memilih menghubungi **Kapten Nemo (DoP/VO - 082339800565)** atau **Kartayadi (Pilot - 085253658140)** dari panel tarif, form pemesanan, profil tim, maupun footer.
-- **Form pembuat pesan WhatsApp** lengkap dengan pratinjau langsung, validasi input, dan tombol salin teks.
-- **Galeri banner 9:16** (`banner-tarif-9x16.jpg` dan `banner-ketentuan-9x16.jpg`) dengan modal pratinjau dan tombol unduh.
-- Responsif untuk layar ponsel, tablet, dan desktop, mendukung navigasi keyboard, serta menghormati pengaturan `prefers-reduced-motion`.
+## Publikasi
+1. Push seluruh isi folder ke root repository.
+2. Settings > Pages > Deploy from a branch > `main` / root.
 
-## Struktur File
-
-```text
-.
-├── .nojekyll
-├── index.html
-├── README.md
-└── assets/
-    ├── css/
-    │   └── style.css
-    ├── js/
-    │   └── main.js
-    └── img/
-        ├── hero-coastline.jpg
-        ├── panorama-lombok.jpg
-        ├── detail-bay.jpg
-        ├── banner-tarif-9x16.jpg
-        └── banner-ketentuan-9x16.jpg
-```
-
-## Cara Deploy ke GitHub Pages
-
-1. Buat repository baru di GitHub (contoh: `drone-lombok`).
-2. Ekstrak file ZIP ini lalu unggah seluruh isi folder ke root repository (pastikan `index.html` dan `.nojekyll` berada di tingkat paling atas, bukan di dalam subfolder ganda).
-   - Lewat Git CLI: `git init`, `git add .`, `git commit -m "Initial deploy"`, lalu push ke branch `main`.
-3. Buka tab **Settings** > **Pages** di repository GitHub.
-4. Pada bagian **Build and deployment**, pilih **Deploy from a branch**, pilih branch `main` dan folder `/ (root)`, lalu klik **Save**.
-5. Setelah live, ubah tag `<meta property="og:image">` di `index.html` menjadi URL penuh (contoh: `https://username.github.io/drone-lombok/assets/img/hero-coastline.jpg`) supaya pratinjau gambar muncul saat link dibagikan di WhatsApp.
+## Setelah membeli domain
+1. Jalankan `python3 set-domain.py domainanda.com` (membuat canonical, og:image, sitemap.xml, CNAME), lalu commit dan push.
+2. Di DNS domain, arahkan A record ke 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153, dan CNAME `www` ke `username.github.io`.
+3. Settings > Pages: isi Custom domain, aktifkan Enforce HTTPS.
+4. Daftarkan di Google Search Console dan kirim sitemap.xml.

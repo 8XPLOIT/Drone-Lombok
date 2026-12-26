@@ -1673,3 +1673,13 @@ h4 {
     transform: none;
   }
 }
+
+.hero{margin-top:-96px;padding-top:150px;min-height:92svh;color:var(--text);background:linear-gradient(90deg,#0a1522f2 20%,#0a152200 62%),linear-gradient(#0a152200 70%,#0a1522),url(../img/hero-dark.jpg) 70% 35%/cover #0a1522}
+[data-theme=light] .hero{background:linear-gradient(90deg,#0a1522e6 20%,#0a152200 62%),linear-gradient(#0a152200 70%,#0a1522cc),url(../img/hero-light.jpg) 70% 35%/cover #0a1522}
+.hero .hero-grid{grid-template-columns:minmax(0,1fr)}.hero .hero-copy{max-width:580px}
+.booking-form .liquid-btn,.booking-form .liquid-surface{-webkit-backdrop-filter:none;backdrop-filter:none}
+@media(max-width:860px){.hero{padding-top:46svh;background:linear-gradient(#0a152200 30svh,#0a1522 56svh),url(../img/hero-dark.jpg) 74% 0/auto 56svh no-repeat #0a1522}
+[data-theme=light] .hero{background:linear-gradient(#0a152200 30svh,#0a1522 56svh),url(../img/hero-light.jpg) 72% 0/auto 56svh no-repeat #0a1522}
+.header-actions .nav-cta{display:none}}
+@media(min-width:860px){.banner-grid{grid-template-columns:repeat(3,minmax(0,1fr));max-width:none}}
+.hero .hero-copy{max-width:540px}

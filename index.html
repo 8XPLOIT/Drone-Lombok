@@ -8,8 +8,9 @@
   <meta property="og:title" content="Jasa Foto & Video Drone Lombok">
   <meta property="og:description" content="Tim 2 orang (Kapten Nemo & Kartayadi) dengan DJI Lito X1 4K HDR 48MP. Paket Express Rp 150.000, Reguler Rp 250.000, Properti Rp 400.000.">
   <meta property="og:type" content="website">
-  <!-- Ganti og:image dengan URL penuh setelah publish di GitHub Pages agar pratinjau WhatsApp tampil -->
-  <meta property="og:image" content="./assets/img/hero-coastline.jpg">
+  <!--domain--><!--/domain-->
+  <meta name="robots" content="index,follow"><meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Drone Lombok", "telephone": "+6282339800565", "areaServed": "Lombok", "priceRange": "Rp150.000 - Rp400.000"}</script>
   <meta name="theme-color" content="#0A1522" id="meta-theme-color">
 
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230A1522'/%3E%3Ccircle cx='16' cy='16' r='5' fill='none' stroke='%23D4B06A' stroke-width='2.2'/%3E%3Cpath d='M7 7l4.2 4.2M25 7l-4.2 4.2M7 25l4.2-4.2M25 25l-4.2-4.2' stroke='%23D4B06A' stroke-width='2' stroke-linecap='round'/%3E%3Ccircle cx='7' cy='7' r='2.2' fill='%23F5F2EB'/%3E%3Ccircle cx='25' cy='7' r='2.2' fill='%23F5F2EB'/%3E%3Ccircle cx='7' cy='25' r='2.2' fill='%23F5F2EB'/%3E%3Ccircle cx='25' cy='25' r='2.2' fill='%23F5F2EB'/%3E%3C/svg%3E">
@@ -76,9 +77,8 @@
         </nav>
 
         <div class="header-actions">
-          <button
-            type="button"
-            class="theme-toggle liquid-btn"
+          <button type="button" class="theme-toggle liquid-btn" id="lang" aria-label="Ganti bahasa / Switch language"><span class="btn-content">EN</span></button>
+          <button type="button" class="theme-toggle liquid-btn"
             id="theme-toggle"
             aria-label="Aktifkan mode terang"
             aria-pressed="false"
@@ -134,10 +134,9 @@
   </header>
 
   <main id="konten-utama">
-    <section class="hero">
+    <section class="hero" data-theme="dark">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">Lombok Tengah dan sekitarnya</p>
           <h1>Jasa foto dan video drone.</h1>
           <p class="hero-lead">
             Dokumentasi udara dengan tim dua orang: Kartayadi sebagai Pilot dan Kapten Nemo sebagai DoP/VO. Menggunakan DJI Lito X1 beresolusi 4K HDR 48MP dengan radius terbang maksimal 3 km dari titik take-off.
@@ -172,22 +171,6 @@
             </div>
           </dl>
         </div>
-
-        <figure class="hero-media">
-          <div class="media-frame liquid-frame">
-            <img
-              src="./assets/img/hero-coastline.jpg"
-              alt="Foto udara garis pantai dan jalan berliku di pesisir Lombok dari ketinggian"
-              width="1030"
-              height="770"
-              fetchpriority="high"
-            >
-          </div>
-          <figcaption class="media-caption">
-            <span>Ilustrasi sudut pandang udara pesisir Lombok</span>
-            <span class="mono-num">4K HDR / 48 MP</span>
-          </figcaption>
-        </figure>
       </div>
     </section>
 
@@ -195,7 +178,6 @@
       <div class="container">
         <div class="section-head" data-reveal>
           <div>
-            <p class="eyebrow">Daftar tarif</p>
             <h2 id="heading-tarif">Pilih paket sesuai kebutuhan lokasi.</h2>
           </div>
           <p class="section-note">
@@ -274,21 +256,6 @@
                 <strong class="estimate-total mono-num" id="pkg-total-price">Rp 250.000</strong>
               </div>
 
-              <div class="wa-picker">
-                <span class="picker-label" id="quick-wa-label">Pilih kontak WhatsApp tujuan</span>
-                <div class="segmented-glass segmented-compact liquid-surface" role="radiogroup" aria-labelledby="quick-wa-label" id="quick-wa-group">
-                  <span class="seg-thumb liquid-thumb" id="quick-wa-thumb" aria-hidden="true"></span>
-                  <button type="button" class="seg-tab is-active" role="radio" aria-checked="true" data-contact="nemo">
-                    <span class="seg-label">Kapten Nemo</span>
-                    <span class="seg-price">DoP/VO · 082339800565</span>
-                  </button>
-                  <button type="button" class="seg-tab" role="radio" aria-checked="false" data-contact="kartayadi">
-                    <span class="seg-label">Kartayadi</span>
-                    <span class="seg-price">Pilot · 085253658140</span>
-                  </button>
-                </div>
-              </div>
-
               <div class="config-actions">
                 <a
                   id="quick-wa-link"
@@ -301,7 +268,7 @@
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                       <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
                     </svg>
-                    <span id="quick-wa-btn-text">Pesan ke Kapten Nemo</span>
+                    <span id="quick-wa-btn-text">Pesan ke Admin</span>
                   </span>
                 </a>
                 <a href="#pesan" class="btn-glass liquid-btn btn-block">
@@ -339,10 +306,9 @@
       <div class="container">
         <div class="crew-gear-grid">
           <div class="crew-col" data-reveal>
-            <p class="eyebrow">Tim lapangan</p>
             <h2 id="heading-tim">Dua orang setiap sesi terbang.</h2>
             <p class="section-note">
-              Satu fokus mengendalikan drone, satu fokus mengarahkan sudut pengambilan gambar dan memantau area sekitar. Anda bebas menghubungi salah satu kontak di bawah untuk cek jadwal.
+              Satu fokus mengendalikan drone, satu fokus mengarahkan sudut pengambilan gambar dan memantau area sekitar. Cek jadwal cukup lewat WhatsApp Admin.
             </p>
 
             <div class="crew-list">
@@ -351,16 +317,8 @@
                 <div class="crew-info">
                   <h3>Kapten Nemo</h3>
                   <p class="crew-role">Director of Photography &amp; Visual Observer</p>
-                  <p class="crew-desc">Pengarahan framing, pemantauan visual lapangan, dan koordinasi materi.</p>
+                  <p class="crew-desc">DoP (Director of Photography) menentukan sudut, komposisi, cahaya, dan gerak kamera. VO (Visual Observer) mengawasi drone dan sekitarnya dengan mata langsung, lalu memperingatkan pilot soal rintangan. VO di sini bukan voice over.</p>
                 </div>
-                <a
-                  class="btn-glass liquid-btn crew-wa"
-                  href="https://wa.me/6282339800565?text=Halo%20Kapten%20Nemo%2C%20saya%20ingin%20tanya%20jadwal%20jasa%20drone."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <span class="btn-content mono-num">082339800565</span>
-                </a>
               </article>
 
               <article class="crew-row surface-row">
@@ -370,14 +328,6 @@
                   <p class="crew-role">Drone Pilot</p>
                   <p class="crew-desc">Pengoperasian penerbangan, keselamatan udara, dan pengecekan zona aman.</p>
                 </div>
-                <a
-                  class="btn-glass liquid-btn crew-wa"
-                  href="https://wa.me/6285253658140?text=Halo%20Kartayadi%2C%20saya%20ingin%20tanya%20jadwal%20jasa%20drone."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <span class="btn-content mono-num">085253658140</span>
-                </a>
               </article>
             </div>
           </div>
@@ -393,7 +343,6 @@
               >
             </div>
             <div class="gear-body">
-              <p class="eyebrow">Perangkat utama</p>
               <h3>DJI Lito X1</h3>
               <dl class="spec-grid">
                 <div>
@@ -431,7 +380,6 @@
       <div class="container">
         <div class="section-head" data-reveal>
           <div>
-            <p class="eyebrow">Informasi &amp; ketentuan</p>
             <h2 id="heading-ketentuan">Aturan kerja yang jelas sebelum terbang.</h2>
           </div>
           <p class="section-note">
@@ -478,7 +426,6 @@
       <div class="container">
         <div class="section-head" data-reveal>
           <div>
-            <p class="eyebrow">Materi promosi</p>
             <h2 id="heading-banner">Banner informasi ukuran 9:16.</h2>
           </div>
           <p class="section-note">
@@ -542,6 +489,33 @@
               </a>
             </div>
           </article>
+<article class="banner-card">
+            <button
+              type="button"
+              class="banner-trigger"
+              data-lightbox-src="./assets/img/banner-promosi-9x16.jpg"
+              data-lightbox-alt="Banner vertikal 9:16 daftar tarif paket jasa foto dan video drone"
+              data-lightbox-title="Banner 3: Promosi"
+              data-lightbox-download="banner-promosi-drone-9x16.jpg"
+            >
+              <img
+                src="./assets/img/banner-promosi-9x16.jpg"
+                alt="Banner vertikal daftar tarif paket Express, Reguler, dan Properti"
+                width="756"
+                height="1344"
+                loading="lazy"
+              >
+            </button>
+            <div class="banner-meta">
+              <div>
+                <h3>Banner promosi</h3>
+                <p>Format 9:16 (756 x 1344 px)</p>
+              </div>
+              <a class="btn-glass liquid-btn" href="./assets/img/banner-promosi-9x16.jpg" download="banner-promosi-drone-9x16.jpg">
+                <span class="btn-content">Unduh</span>
+              </a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -550,10 +524,9 @@
       <div class="container">
         <div class="booking-grid surface-card" data-reveal>
           <div class="booking-intro">
-            <p class="eyebrow">Pemesanan &amp; konsultasi</p>
-            <h2 id="heading-pesan">Kirim pesan langsung ke WhatsApp pilihan Anda.</h2>
+            <h2 id="heading-pesan">Kirim pesanan ke WhatsApp Admin.</h2>
             <p class="section-note">
-              Lengkapi data singkat di samping agar pesan yang terkirim sudah rapi dan jelas. Anda bisa memilih mengirim langsung ke <strong>Kapten Nemo (DoP/VO)</strong> atau <strong>Kartayadi (Pilot)</strong>.
+              Lengkapi data singkat, pesannya tersusun otomatis dengan format WhatsApp.
             </p>
 
             <div class="wa-preview-box">
@@ -615,38 +588,14 @@
               </span>
             </label>
 
-            <fieldset class="contact-fieldset">
-              <legend>Kirim ke siapa?</legend>
-              <div class="contact-options">
-                <label class="contact-choice liquid-surface">
-                  <input type="radio" name="recipient" value="nemo" checked>
-                  <span class="choice-body">
-                    <strong>Kapten Nemo</strong>
-                    <span class="choice-meta">DoP / VO · 082339800565</span>
-                  </span>
-                </label>
-
-                <label class="contact-choice liquid-surface">
-                  <input type="radio" name="recipient" value="kartayadi">
-                  <span class="choice-body">
-                    <strong>Kartayadi</strong>
-                    <span class="choice-meta">Pilot · 085253658140</span>
-                  </span>
-                </label>
-              </div>
-            </fieldset>
-
             <div class="form-actions">
               <button type="submit" class="btn-glass-primary liquid-btn btn-lg btn-block" id="submit-wa-btn">
                 <span class="btn-content">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
                   </svg>
-                  <span id="submit-wa-text">Kirim ke Kapten Nemo</span>
+                  <span id="submit-wa-text">Kirim ke Admin</span>
                 </span>
-              </button>
-              <button type="button" class="btn-glass liquid-btn btn-block" id="alt-wa-btn">
-                <span class="btn-content" id="alt-wa-text">Atau kirim ke Kartayadi (085253658140)</span>
               </button>
             </div>
           </form>
@@ -664,7 +613,7 @@
 
       <div class="footer-contacts">
         <a href="https://wa.me/6282339800565" target="_blank" rel="noopener noreferrer">
-          <span>Kapten Nemo (DoP/VO)</span>
+          <span>Kapten Nemo (DoP/VO, Admin)</span>
           <strong class="mono-num">082339800565</strong>
         </a>
         <a href="https://wa.me/6285253658140" target="_blank" rel="noopener noreferrer">
@@ -675,7 +624,7 @@
 
       <div class="footer-bottom">
         <span>Pembayaran: BCA, QRIS, DANA</span>
-        <span>Lombok Tengah, NTB</span>
+        <span>Lombok Tengah, NTB</span><span>© <span id="year">2026</span> Drone Lombok</span>
       </div>
     </div>
   </footer>
