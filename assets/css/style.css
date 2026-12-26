@@ -1683,3 +1683,12 @@ h4 {
 .header-actions .nav-cta{display:none}}
 @media(min-width:860px){.banner-grid{grid-template-columns:repeat(3,minmax(0,1fr));max-width:none}}
 .hero .hero-copy{max-width:540px}
+#lang .btn-content{display:flex;align-items:center;gap:5px}
+.to-top{position:fixed;z-index:40;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:58px;height:58px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--border-strong);background:var(--surface-glass-strong);color:var(--accent-text);-webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%);box-shadow:var(--shadow-glass);cursor:pointer;opacity:0;visibility:hidden;transform:translateY(16px);transition:.25s}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top .rotor{transform-box:fill-box;transform-origin:center}
+.to-top:hover .rotor,.to-top:focus-visible .rotor{animation:spin .25s linear infinite}
+@keyframes spin{50%{transform:scaleX(.2)}}
+@media(prefers-reduced-motion:reduce){.to-top .rotor{animation:none!important}}
+.site-footer{padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}
+@media(max-width:520px){.nav-shell{gap:6px;padding-inline:8px}.header-actions{gap:4px}.header-actions .theme-toggle,.header-actions .menu-toggle{padding-inline:8px;min-width:40px}.menu-toggle-inner>span{display:none}#lang svg{display:none}.brand{gap:6px;min-width:0}}
