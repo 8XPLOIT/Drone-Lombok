@@ -1761,3 +1761,49 @@ h4 {
 [data-page=order] .rate-config{border:0;border-top:1px solid var(--border-subtle,rgba(255,255,255,.12));padding:16px 0 0}
 [data-page=order] .book-now{justify-content:center;margin-bottom:14px}
 [data-page=order] #pesan{scroll-margin-top:90px}
+
+/* Portfolio */
+.pf{padding-top:32px}.pf-head{text-align:center;max-width:62ch;margin:0 auto 32px}.pf-head h1{margin-bottom:10px}
+.bento{display:flex;flex-direction:column;gap:14px}
+.bento-row{display:flex;gap:14px;align-items:flex-start}
+.shot{flex:var(--r) 1 0;min-width:0;margin:0;position:relative}
+.shot button{display:block;width:100%;padding:0;border:1px solid var(--media-ring);border-radius:22px;overflow:hidden;background:none;cursor:zoom-in}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease-spring)}
+.shot figcaption{position:absolute;left:10px;bottom:10px;right:10px;width:fit-content;padding:5px 12px;border-radius:99px;font-size:.78rem;color:#fff;background:rgba(10,21,34,.6);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);pointer-events:none}
+@media(hover:hover){.shot button:hover img{transform:scale(1.04)}.ig-card:hover{transform:translateY(-4px)}}
+.video-frame{aspect-ratio:16/9;border-radius:22px;overflow:hidden}.video-frame iframe{width:100%;height:100%;border:0;display:block}
+.pf-title{text-align:center;margin:48px 0 20px}
+.ig-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ig-card{position:relative;aspect-ratio:4/5;border-radius:22px;overflow:hidden;color:var(--text);text-decoration:none;transition:transform .35s var(--ease-spring)}
+.ig-card img{width:100%;height:100%;object-fit:cover}
+.ig-card>span{position:absolute;left:10px;right:10px;bottom:10px;padding:10px 14px;border-radius:16px;display:flex;flex-direction:column;font-size:.85rem}
+.social-strip{margin-top:14px;padding:16px 20px;border-radius:26px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.social-strip ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}.social-strip li{padding:4px 12px;border:1px solid var(--media-ring);border-radius:99px;font-size:.8rem}
+.social-strip>div{display:flex;flex-wrap:wrap;gap:8px}
+[data-page=portfolio] .lightbox-dialog{width:min(100%,1100px)}[data-page=portfolio] .lightbox-stage img{width:100%;height:auto;max-height:75dvh;object-fit:contain}
+[data-page=portfolio] .site-footer .container{max-width:1140px}
+.desktop-nav a[aria-current]{color:var(--accent-text);background:var(--accent-soft)}
+@media(max-width:640px){.bento-row{flex-wrap:wrap;gap:10px}.shot{flex:1 1 100%}.shot[style*="0.8"]{flex:1 1 40%}.ig-grid{gap:8px}.ig-card>span{padding:6px 8px;font-size:.68rem;left:5px;right:5px;bottom:5px}.social-strip>div,.social-strip>div>a{width:100%;justify-content:center}}
+@media(min-width:861px) and (max-width:1100px){.desktop-nav a{padding:0 5px;font-size:.78rem}.header-actions .lang-code+*,#lang svg{display:none}}
+
+/* Tautan dan halaman pembayaran */
+.pay-link{color:inherit;text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
+a.pay-chip{text-decoration:none;color:inherit}a.pay-chip:hover{background:var(--accent-soft)}
+[data-page=payment] main .container,[data-page=payment] .site-footer .container{width:min(820px,100% - 32px);margin-inline:auto}
+.pay{padding-top:32px}.pay-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pay-card{border-radius:26px;padding:24px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;min-width:0}
+.pay-num{font-size:clamp(1.05rem,3vw,1.5rem);font-weight:800;color:var(--accent-text);overflow-wrap:anywhere;max-width:100%}
+.pay-qr{grid-column:1/-1}.pay-qr img{width:min(100%,360px);height:auto;border-radius:18px;background:#fff;min-height:200px}
+.pay-note{text-align:center;max-width:60ch;margin:24px auto 0}.pay-status{text-align:center;min-height:1.5em}
+@media(max-width:560px){.pay-grid{grid-template-columns:1fr}}
+/* Portfolio: rata tengah dan rapi */
+[data-page=portfolio] main .container,[data-page=portfolio] .site-footer .container{width:min(1100px,100% - 32px);margin-inline:auto}
+.shot figcaption{left:50%;right:auto;transform:translateX(-50%);max-width:calc(100% - 16px);width:max-content;text-align:center}
+.social-strip{flex-direction:column;justify-content:center;text-align:center}.social-strip ul,.social-strip>div{justify-content:center}
+@media(max-width:640px){
+.bento{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:dense;gap:10px}
+.bento-row{display:contents}
+.bento .shot{grid-column:1/-1}.bento .shot[style*="0.8"]{grid-column:span 1}
+.bento>.bento-row:first-child .shot{order:-2}.video-frame{grid-column:1/-1;order:-1}
+.shot figcaption{font-size:.68rem;padding:4px 9px}}
+.shot figcaption{top:10px;bottom:auto}

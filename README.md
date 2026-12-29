@@ -47,7 +47,7 @@ Harga belum termasuk transportasi tim. Biayanya dikonfirmasi sesuai jarak lokasi
 - **Radius terbang** maksimal 3 km dari titik take-off. Ini jarak terbang drone, bukan jarak perjalanan tim.
 - **Cuaca dan keamanan:** jadwal mengikuti cuaca, kekuatan sinyal, dan aturan zona terbang, termasuk area sekitar bandara dan kawasan terbatas.
 - **Reschedule gratis** bila hujan atau angin kencang.
-- **Pembayaran:** BCA, QRIS, DANA, atau tunai. Detail rekening diberikan saat konfirmasi.
+- **Pembayaran:** BCA, QRIS, DANA, atau tunai. Detail ada di [halaman pembayaran](https://lombokdrone.web.id/link/payment.html).
 
 ## Tim dan perangkat
 
