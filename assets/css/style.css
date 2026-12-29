@@ -1807,3 +1807,40 @@ a.pay-chip{text-decoration:none;color:inherit}a.pay-chip:hover{background:var(--
 .bento>.bento-row:first-child .shot{order:-2}.video-frame{grid-column:1/-1;order:-1}
 .shot figcaption{font-size:.68rem;padding:4px 9px}}
 .shot figcaption{top:10px;bottom:auto}
+
+/* Judul portfolio rata kiri, judul pembayaran tetap di tengah */
+[data-page=portfolio] .pf-head{text-align:left;max-width:none;margin:0 0 24px}
+[data-page=portfolio] .pf-head h1,[data-page=portfolio] .pf-head p{max-width:none;margin-inline:0}
+[data-page=payment] .pf-head h1{margin-inline:auto}
+/* Perpindahan halaman */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:vt-out .25s ease both}
+::view-transition-new(root){animation:vt-in .45s var(--ease-spring) both}
+@keyframes vt-out{to{opacity:0}}
+@keyframes vt-in{from{opacity:0;translate:0 14px}}
+/* Teks judul masuk */
+.pf-head h1{animation:rise .8s var(--ease-spring) both}.pf-head p{animation:rise .8s var(--ease-spring) .12s both}
+@keyframes rise{from{opacity:0;translate:0 22px;filter:blur(8px)}}
+/* Muncul saat digulir */
+.rv{opacity:0;translate:0 30px;scale:.98}
+.rv.in{opacity:1;translate:0 0;scale:1;transition:opacity .8s ease var(--d,0s),translate .8s var(--ease-spring) var(--d,0s),scale .8s var(--ease-spring) var(--d,0s),transform .35s var(--ease-spring),box-shadow .35s}
+/* Hover dan tahan */
+.shot button{position:relative;transition:box-shadow .4s,transform .35s var(--ease-spring)}
+.shot button::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.28) 50%,transparent 65%);translate:-120% 0;pointer-events:none}
+.shot img,.ig-card img{transition:transform .8s var(--ease-spring),filter .5s}
+.shot figcaption,.ig-card>span{transition:translate .35s var(--ease-spring),background-color .35s,color .35s}
+.pay-card{transition:transform .35s var(--ease-spring),box-shadow .35s}.pay-card h2,.pay-num{transition:letter-spacing .35s var(--ease-spring),text-shadow .35s}
+.shot.held button,.ig-card.held,.pay-card.held{transform:scale(.975)}
+.shot.held img,.ig-card.held img{transform:scale(1.08);filter:saturate(1.15) brightness(1.06)}
+.shot.held figcaption{background:var(--accent);color:var(--accent-ink)}
+.pay-card.held .pay-num,.pay-card.held h2{letter-spacing:.03em;text-shadow:0 0 18px var(--accent)}
+@media(hover:hover){
+.shot:hover button,.ig-card:hover{box-shadow:0 22px 44px -20px rgba(0,0,0,.75)}
+.shot:hover button::after{translate:120% 0;transition:translate .9s ease}
+.shot:hover img,.ig-card:hover img{transform:scale(1.07);filter:saturate(1.12) brightness(1.04)}
+.shot:hover figcaption{background:var(--accent);color:var(--accent-ink);translate:0 3px}
+.ig-card:hover>span{translate:0 -6px}
+.pay-card:hover{transform:translateY(-6px);box-shadow:0 24px 46px -22px rgba(0,0,0,.7)}
+.pay-card:hover .pay-num,.pay-card:hover h2{letter-spacing:.02em;text-shadow:0 0 16px var(--accent)}
+.pf-head h1:hover{text-shadow:0 0 28px var(--accent);transition:text-shadow .4s}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;translate:none;scale:none}}
